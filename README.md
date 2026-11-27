@@ -95,6 +95,7 @@ Nexgn is publicly listed, reviewed, and tracked across leading SaaS and indie-ma
 | Platform | Listing & Reviews |
 | :--- | :--- |
 | **G2** | [Read Nexgn Reviews on G2](https://www.g2.com/products/nexgn/reviews?source=search) |
+| **Capterra** | [Read Nexgn Reviews on Capterra](https://www.capterra.com/p/10271618/Nexgn/reviews?source=search) |
 | **Product Hunt** | [Explore Nexgn on Product Hunt](https://www.producthunt.com/posts/nexgn/embed) |
 | **SaaSHub** | [Compare Nexgn Alternatives on SaaSHub](https://www.saashub.com/nexgn-alternatives) |
 | **DevHunt** | [Nexgn Developer Launch on DevHunt](https://devhunt.org/tool/nexgn) |

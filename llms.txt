@@ -1,0 +1,29 @@
+# Nexgn Sign
+
+> **Nexgn** (`https://nexgn.cloud/`) is the official platform website, while **Nexgn Sign** (`https://sign.nexgn.cloud/`) is the cloud digital signature and agreement workflow application for preparing, routing, signing, and tracking agreements with tamper-evident audit trails.
+
+## Ecosystem Overview
+- **Main Website (`https://nexgn.cloud/`)**: Product showcase, transparent pricing, legal/compliance center, and customer resources.
+- **Web Application (`https://sign.nexgn.cloud/`)**: Workspace portal for document preparation, multi-signer routing, templates, contact directory, NexVault storage sync, and workspace settings.
+
+## Core Capabilities (`sign.nexgn.cloud`)
+- **Authentication & Workspace Security**: Email verification, Google Sign-In/Sign-Up, password recovery, TOTP two-factor authentication (2FA), active session controls, and role-based team permissions.
+- **Interactive Agreement Studio**: Two-step preparation for multi-party signature requests and self-signing, PDF page append/rotate/delete controls, field duplication across pages, and 4K-to-mobile responsive touch editing.
+- **Sequential Routing & Scheduling**: Ordered signing workflows, scheduled future dispatches, live status tracking, automated reminders, and cancellation controls.
+- **Frictionless Recipient Signing**: Zero-account browser signing with informed consent, typed/drawn/uploaded signatures, and completed audit certificates.
+- **Templates & Contact Directory**: Reusable agreement templates and team signer directories.
+- **NexVault (Google Drive BYOS)**: Optional workspace Google Drive auto-sync with structured folder routing and custom file naming rules.
+
+## Public Entry Points
+- `/` and `/login` (Sign in)
+- `/signup` (Account creation)
+- `/forgot-password` (Account recovery)
+- `/pricing` (Plans & pricing)
+
+## Frequently Asked Questions
+- **What is the difference between `nexgn.cloud` and `sign.nexgn.cloud`?**
+  `nexgn.cloud` is the public product and trust center website, while `sign.nexgn.cloud` is the Nexgn web application where teams prepare, send, sign, and track agreements.
+- **Do external signers need an account to sign?**
+  No. External recipients open their private signing link on desktop or mobile browsers to review and complete their signature without registering.
+- **Does Nexgn support two-factor authentication (2FA)?**
+  Yes. Workspace users can enable TOTP authenticator 2FA alongside email verification and active session management.

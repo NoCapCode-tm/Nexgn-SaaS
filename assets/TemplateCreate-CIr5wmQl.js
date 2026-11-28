@@ -1,0 +1,1 @@
+import{a as e,m as t}from"./react-vendor-Qd7fkTZi.js";import{n}from"./editor-vendor-CNk23a0g.js";var r=n();function i(){let[n]=t(),i=n.get(`tab`),a=n.get(`fromDoc`),o=n.get(`title`),s=new URLSearchParams;return s.set(`modal`,`create`),i&&s.set(`tab`,i),a&&s.set(`fromDoc`,a),o&&s.set(`title`,o),(0,r.jsx)(e,{to:`/templates?${s.toString()}`,replace:!0})}export{i as default};

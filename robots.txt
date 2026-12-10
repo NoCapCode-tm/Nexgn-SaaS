@@ -1,0 +1,55 @@
+User-agent: *
+Allow: /
+Allow: /pricing
+Allow: /login
+Allow: /signup
+Disallow: /dashboard
+Disallow: /agreements
+Disallow: /create
+Disallow: /templates
+Disallow: /directory
+Disallow: /contacts
+Disallow: /nexvault
+Disallow: /settings
+Disallow: /sign/
+Disallow: /document/
+Disallow: /invite/
+Disallow: /verify
+Disallow: /verify-2fa
+Disallow: /reset-password
+Disallow: /reset/
+Disallow: /auth/
+
+User-agent: GPTBot
+Allow: /
+Allow: /pricing
+Disallow: /sign/
+Disallow: /document/
+Disallow: /verify
+Disallow: /auth/
+
+User-agent: ClaudeBot
+Allow: /
+Allow: /pricing
+Disallow: /sign/
+Disallow: /document/
+Disallow: /verify
+Disallow: /auth/
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /pricing
+Disallow: /sign/
+Disallow: /document/
+Disallow: /verify
+Disallow: /auth/
+
+User-agent: Google-Extended
+Allow: /
+Allow: /pricing
+Disallow: /sign/
+Disallow: /document/
+Disallow: /verify
+Disallow: /auth/
+
+Sitemap: https://sign.nexgn.cloud/sitemap.xml

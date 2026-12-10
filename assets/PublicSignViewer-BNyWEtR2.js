@@ -1,0 +1,1 @@
+import e from"./PublicSignerPage-DJySHiCL.js";import{n as t}from"./editor-vendor-CNk23a0g.js";var n=t();function r(){return(0,n.jsx)(e,{readOnly:!0})}export{r as default};
